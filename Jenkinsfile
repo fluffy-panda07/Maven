@@ -3,7 +3,7 @@ pipeline{
 	tools{ maven 'Maven'}
 	stages{
 		stage('Checkout'){
-		steps{ git branch :'master',url:''}
+		steps{ git branch :'master',url:'https://github.com/fluffy-panda07/Maven.git'}
 		}
 		stage('Build'){
 		steps{ sh 'mvn clean package'}
